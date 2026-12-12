@@ -1,0 +1,15 @@
+{
+  "name": "fitness-tracking",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack fitness tracking app split into 5 team-owned parts",
+  "scripts": {
+    "install:backend": "npm install --prefix part-2-backend",
+    "install:frontend": "npm install --prefix part-1-frontend",
+    "install:all": "npm run install:backend && npm run install:frontend",
+    "dev:backend": "npm run dev --prefix part-2-backend",
+    "dev:frontend": "npm run dev --prefix part-1-frontend",
+    "start:backend": "npm run start --prefix part-2-backend",
+    "start:frontend": "npm run dev --prefix part-1-frontend"
+  }
+}
