@@ -101,6 +101,7 @@ Frontend runs on: `http://localhost:5173`
 | Ranjitha | [@ranjithar9969-art](https://github.com/ranjithar9969-art) | `part-4-workout-tracking/` — workout update, filtering & stats API |
 | Rakesh-gouda | [@Rakesh-gouda](https://github.com/Rakesh-gouda) | Project setup & maintenance |
 | devurrashmi-ai | [@devurrashmi-ai](https://github.com/devurrashmi-ai) | `part-1-frontend/` — sortable workout history table |
+| rakshanayak290-dev | [@rakshanayak290-dev](https://github.com/rakshanayak290-dev) | `part-1-frontend/` — workout search & type filter |
 
 ## Repo Structure
 ```text
