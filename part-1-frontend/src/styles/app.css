@@ -378,6 +378,59 @@ code {
 .text-amber { color: #b8791a; font-weight: 700; }
 .text-green { color: #2f865b; font-weight: 700; }
 
+/* Weekly goal + streak */
+.goal-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.goal-card .panel-head { margin-bottom: 12px; }
+.goal-values {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+.goal-values .muted { margin: 0; }
+.goal-big {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.5px;
+  color: #213532;
+}
+.goal-of {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #7a8a86;
+  margin-left: 6px;
+  letter-spacing: 0;
+}
+.progress-track {
+  height: 10px;
+  border-radius: 999px;
+  background: #eef3f1;
+  border: 1px solid var(--line-light);
+  overflow: hidden;
+}
+.progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #45b89f, #1f8f7a);
+  transition: width 0.4s ease;
+}
+.progress-fill.is-complete {
+  background: linear-gradient(90deg, #5cbf8e, #3a9d6b);
+}
+.pill-done {
+  background: var(--green-soft);
+  border-color: #cfe9da;
+  color: #2f865b;
+}
+
 /* Chart */
 .chart {
   display: flex;
@@ -485,6 +538,7 @@ code {
 }
 @media (max-width: 860px) {
   .app { grid-template-columns: 1fr; }
+  .goal-grid { grid-template-columns: 1fr; }
   .sidebar {
     position: static;
     min-height: auto;
