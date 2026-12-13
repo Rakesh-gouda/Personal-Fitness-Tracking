@@ -355,6 +355,31 @@ code {
 .table tbody tr:last-child td { border-bottom: none; }
 .align-right { text-align: right; }
 
+.th-sort {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.77rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6d7f7b;
+  font-weight: 700;
+}
+.th-sort:hover { color: var(--teal); }
+.th-sort:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+.th-sort.is-active { color: var(--teal); }
+.sort-arrow { font-size: 0.7rem; opacity: 0.55; }
+.th-sort.is-active .sort-arrow { opacity: 1; }
+
 .pill {
   display: inline-block;
   padding: 5px 10px;
