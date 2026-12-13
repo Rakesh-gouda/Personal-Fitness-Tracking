@@ -21,6 +21,7 @@ Server: `http://localhost:5000`
 - `GET /api/health`
 - `GET /api/dashboard`
 - `GET/POST/DELETE /api/workouts` (from part-4)
+- `GET /api/workouts/stats` and `PUT /api/workouts/:id` (from part-4)
 - `GET/POST/DELETE /api/nutrition` (from part-5)
 - `GET /api/progress` (from part-5)
 
