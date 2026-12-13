@@ -93,6 +93,13 @@ Frontend runs on: `http://localhost:5173`
 - Person 4: `part-4-workout-tracking/`
 - Person 5: `part-5-nutrition-progress/`
 
+## Contributors
+
+| Contributor | GitHub | Area |
+|---|---|---|
+| Rashmi G | [@gsrashmi12-web](https://github.com/gsrashmi12-web) | `part-1-frontend/` — dashboard weekly goal & workout streak |
+| Rakesh-gouda | [@Rakesh-gouda](https://github.com/Rakesh-gouda) | Project setup & maintenance |
+
 ## Repo Structure
 ```text
 Fitness Tracking/
