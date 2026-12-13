@@ -100,6 +100,7 @@ Frontend runs on: `http://localhost:5173`
 | Rashmi G | [@gsrashmi12-web](https://github.com/gsrashmi12-web) | `part-1-frontend/` — dashboard weekly goal & workout streak |
 | Ranjitha | [@ranjithar9969-art](https://github.com/ranjithar9969-art) | `part-4-workout-tracking/` — workout update, filtering & stats API |
 | Rakesh-gouda | [@Rakesh-gouda](https://github.com/Rakesh-gouda) | Project setup & maintenance |
+| devurrashmi-ai | [@devurrashmi-ai](https://github.com/devurrashmi-ai) | `part-1-frontend/` — sortable workout history table |
 
 ## Repo Structure
 ```text
